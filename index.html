@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohd Sarim Khan — Portfolio</title>
+  <meta name="description" content="Personal portfolio showcasing my projects, skills, and services as a software developer.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Decorative background blobs -->
+  <div class="aurora" aria-hidden="true">
+    <span class="aurora-blob blob-1"></span>
+    <span class="aurora-blob blob-2"></span>
+    <span class="aurora-blob blob-3"></span>
+  </div>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Portfolio<span class="logo-dot">.</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"     class="nav-link active-link">Home</a></li>
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#skills"   class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="burger" id="burger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-text reveal">
+          <p class="hero-greeting">Hello, my name is</p>
+          <h1 class="hero-name">Sarim Khan</h1>
+          <!-- FIX: entire role stays on ONE line using flex + nowrap -->
+          <p class="hero-role">
+            And I'm a&nbsp;<span class="text-gradient" id="role-text">Web Developer</span><span class="cursor" aria-hidden="true"></span>
+          </p>
+          <p class="hero-description">
+            I'm a passionate fresher developer who loves building things for the web.
+            From clean frontends to solid backends — I enjoy every part of the process.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact"  class="btn btn-primary">Hire Me</a>
+            <a href="#projects" class="btn btn-glass">View Projects</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/sarim2255" target="_blank" class="social-icon" aria-label="GitHub"><img src="assets/github.svg" alt="GitHub"></a>
+            <a href="https://www.linkedin.com/in/mohd-sarim-khan-7389b6254/" target="_blank" class="social-icon" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
+            <a href="https://www.instagram.com/_sarim_khan___/" target="_blank" class="social-icon" aria-label="Instagram"><img src="assets/instagram.svg" alt="Instagram"></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="photo-frame">
+            <img src="images/profile1.jpg" alt="Your Name">
+          </div>
+          <div class="floating-badge badge-1">
+            <span class="badge-number">5+</span>
+            <span class="badge-label">Projects</span>
+          </div>
+          <div class="floating-badge badge-2">
+            <span class="badge-number">6+</span>
+            <span class="badge-label">Languages</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-eyebrow">Who I Am</p>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="photo-frame photo-frame--square">
+              <img src="images/full.jpg" alt="Your Name">
+            </div>
+          </div>
+
+          <div class="about-text reveal">
+            <h3 class="about-heading">
+              I'm <span class="text-gradient">Mohd Sarim Khan</span>, a Full Stack Developer
+            </h3>
+            <p class="about-paragraph">
+              I'm a recent graduate with a strong foundation in software development.
+              I love solving problems through code and building projects that are both
+              functional and visually appealing.
+            </p>
+            <p class="about-paragraph">
+              I'm currently seeking my first professional opportunity where I can contribute,
+              grow, and keep learning. I'm a quick learner, a team player, and I bring
+              genuine enthusiasm to everything I build.
+            </p>
+
+            <div class="about-info-grid">
+              <div class="info-item">
+                <span class="info-label">Name</span>
+                <span class="info-value">Mohd Sarim Khan</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Email</span>
+                <span class="info-value">sarim2255@.com</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Location</span>
+                <span class="info-value">Varanasi, India</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Status</span>
+                <span class="info-value">Open to opportunities</span>
+              </div>
+            </div>
+
+            <a href="assets/MSK_Resume.pdf" target="_blank" class="btn btn-primary" download>Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-eyebrow">What I Provide</p>
+          <h2 class="section-title">My Services</h2>
+        </div>
+
+        <div class="services-grid">
+
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="4" width="18" height="4" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="3" y="10" width="18" height="4" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="3" y="16" width="18" height="4" rx="1" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Backend Development</h3>
+            <p class="service-description">
+              Building server-side logic, REST APIs, and database integrations using
+              Node.js, Python, and Java — focused on clean, reliable code.
+            </p>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 4h16v12H4z" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M9 20h6M12 16v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Frontend Development</h3>
+            <p class="service-description">
+              Creating responsive, accessible web interfaces using HTML, CSS, and
+              JavaScript — making sure every page looks great on any device.
+            </p>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 6L3 12l5 6M16 6l5 6-5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Full Stack Development</h3>
+            <p class="service-description">
+              Handling both frontend and backend — from UI to database — to deliver
+              complete, working web applications end to end.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-eyebrow">What I Know</p>
+          <h2 class="section-title">My Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skills-text reveal">
+            <h3 class="skills-heading">Languages &amp; Technologies</h3>
+            <p class="about-paragraph">
+              As a fresher, I've built a solid base across multiple languages and tools through
+              coursework, personal projects, and self-study. I'm always adding new skills to
+              my toolkit.
+            </p>
+            <!-- TECH BADGE PILLS -->
+            <div class="tech-pills">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">Python</span>
+              <span class="pill">Java</span>
+              <span class="pill">Node.js</span>
+              <span class="pill">React</span>
+              <span class="pill">Git &amp; GitHub</span>
+              <!-- Add more here: <span class="pill">Your Skill</span> -->
+            </div>
+            <a href="#projects" class="btn btn-primary" style="margin-top: var(--space-md);">View My Work</a>
+          </div>
+
+          <div class="skills-bars reveal">
+            <!-- Update these to YOUR actual skills and levels -->
+            <div class="skill-bar" data-level="80">
+              <div class="skill-bar-head"><span>HTML &amp; CSS</span><span class="skill-percent">80%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="70">
+              <div class="skill-bar-head"><span>JavaScript</span><span class="skill-percent">70%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="90">
+              <div class="skill-bar-head"><span>Python</span><span class="skill-percent">90%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="60">
+              <div class="skill-bar-head"><span>Java</span><span class="skill-percent">60%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="55">
+              <div class="skill-bar-head"><span>Node.js</span><span class="skill-percent">55%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill-bar" data-level="60">
+              <div class="skill-bar-head"><span>Git &amp; GitHub</span><span class="skill-percent">60%</span></div>
+              <div class="skill-track"><div class="skill-fill"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-eyebrow">What I've Built</p>
+          <h2 class="section-title">My Projects</h2>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project-card reveal">
+            <div class="project-icon-wrap project-icon--one" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="4" width="18" height="13" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M7 9h4M7 12h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="project-title">Examify</h3>
+            <p class="project-description">
+              A full-stack web application for conducting and managing online exams — featuring secure
+              login, role-based access control, automated result processing, and performance tracking,
+              all wrapped in a clean responsive interface.
+            </p>
+            <ul class="project-tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              <li>Python</li>
+              <li>Django</li>
+              <li>SQLite</li>
+            </ul>
+            <div class="project-links">
+              
+              <a class="btn btn-glass project-github" href="https://github.com/Sarim2255/Examify" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon-wrap project-icon--two" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="project-title">Cartify</h3>
+            <p class="project-description">
+              A full-featured e-commerce platform with product listings, shopping cart, and checkout.
+Built with PHP and MySQL on the backend, plus a dedicated admin panel for managing
+products and orders end-to-end.
+            </p>
+            <ul class="project-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>Admin Panel</li>
+            </ul>
+            <div class="project-links">
+              <a class="btn btn-glass project-github" href="https://github.com/Sarim2255/PHP-Project/tree/main/cartify" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon-wrap project-icon--three" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 17l5-5 4 4 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="project-title">Fixify</h3>
+            <p class="project-description">
+              An online platform where users can book smartphone servicing appointments, track repair
+status, and process payments — with a login system for personalized experiences and a
+fully responsive UI optimized for both desktop and mobile.
+            </p>
+            <ul class="project-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+              <li>MySQL</li>
+              <li>Responsive Design</li>
+
+            </ul>
+            <div class="project-links">
+              <a class="btn btn-glass project-github" href="https://github.com/Sarim2255/Flixify" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon-wrap project-icon--four" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M12 7v5l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="project-title">Smart Event Manager</h3>
+            <p class="project-description">
+              Developed a web-based event management platform during a 24-hour Tech Marathon competition. Implemented event registration, participation tracking, and event management features. Collaborated with a team to deliver a solution within strict time constraints.
+
+            </p>
+            <ul class="project-tags">
+              <li>Python</li>
+              <li>React.js</li><li>Django</li><li>SQLite</li>
+            </ul>
+            <div class="project-links">
+               
+              <a class="btn btn-glass project-github" href="https://github.com/Sarim2255" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-icon-wrap project-icon--five" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="3" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="13" y="3" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="3" y="13" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+                <rect x="13" y="13" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="project-title">Mobile Price Predictor</h3>
+            <p class="project-description">
+              A machine learning model that predicts mobile phone prices based on device features.
+              Built with Python — includes data preprocessing, analysis, and visualization using
+              Pandas and Matplotlib, with predictive models trained and evaluated via Scikit-Learn.
+            </p>
+            <ul class="project-tags">
+              <li>Python</li>
+              <li>Pandas</li>
+              <li>Matplotlib</li>
+              <li>Scikit-Learn</li>
+              <li>Machine Learning</li>
+            </ul>
+            <div class="project-links">
+           
+              <a class="btn btn-glass project-github" href="https://github.com/Sarim2255/Predict_Mobile_Phone_Pricing" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="section-title">Contact Me</h2>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info reveal">
+            <h3 class="contact-heading">Let's Connect</h3>
+            <p class="about-paragraph">
+              I'm actively looking for my first opportunity as a developer. Whether you have
+              a project, an internship, or just want to say hi — my inbox is always open!
+            </p>
+
+            <ul class="contact-details">
+              <li>
+                <span class="contact-icon">@</span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:sarim2255@gmail.com">sarim2255@gmail.com</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">&#9742;</span>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+910000000000">+91 87658 06440</a>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon">&#9737;</span>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span>Varanasi, India</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <h3 class="contact-heading">Message Me</h3>
+
+            <div class="form-group">
+              <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
+              <label for="name" class="form-label">Name</label>
+              <span class="form-error" id="error-name">Please enter your name.</span>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
+              <label for="email" class="form-label">Email</label>
+              <span class="form-error" id="error-email">Please enter a valid email address.</span>
+            </div>
+
+            <div class="form-group">
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder=" " rows="5" required></textarea>
+              <label for="message" class="form-label">Message</label>
+              <span class="form-error" id="error-message">Please enter a message.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+            <p class="form-success" id="form-success" role="status">Thanks! Your message has been received.</p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo">Portfolio<span class="logo-dot">.</span></a>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p class="footer-copy">Created by <span class="text-gradient">Mohd Sarim Khan</span> &middot; &copy; 2026 All rights reserved.</p>
+    </div>
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">&uarr;</button>
+  </footer>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/effects.js"></script>
+</body>
+</html>

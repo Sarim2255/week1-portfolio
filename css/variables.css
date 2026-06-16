@@ -1,0 +1,70 @@
+/* ============================================
+   DESIGN TOKENS
+   A bold, modern "aurora glass" theme — deep
+   violet-black base, glowing violet + cyan
+   accents, frosted-glass surfaces.
+   ============================================ */
+
+:root {
+  /* --- Color: backgrounds --- */
+  --bg-base:     #0A0817;   /* deep violet-black */
+  --bg-surface:  #15112B;   /* section / panel base */
+  --bg-glass:    rgba(255, 255, 255, 0.04);
+  --bg-glass-strong: rgba(255, 255, 255, 0.07);
+
+  /* --- Color: text --- */
+  --text-primary:   #F8F7FC;
+  --text-secondary: #ADA8C9;
+  --text-muted:     #6F6A8E;
+
+  /* --- Color: accents --- */
+  --accent-violet:        #8B5CF6;
+  --accent-violet-bright: #B794FF;
+  --accent-cyan:          #22D3EE;
+  --accent-pink:          #F472B6;
+
+  /* --- Gradients --- */
+  --gradient-primary: linear-gradient(135deg, var(--accent-violet), var(--accent-cyan));
+  --gradient-text: linear-gradient(135deg, var(--accent-violet-bright), var(--accent-cyan));
+
+  /* --- Borders --- */
+  --border-glass: rgba(255, 255, 255, 0.08);
+  --border-glow: rgba(139, 92, 246, 0.45);
+
+  /* --- Glow shadows --- */
+  --glow-violet: 0 0 30px rgba(139, 92, 246, 0.45);
+  --glow-violet-soft: 0 0 50px rgba(139, 92, 246, 0.2);
+  --glow-cyan: 0 0 30px rgba(34, 211, 238, 0.4);
+
+  /* --- Typography --- */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  /* --- Type scale --- */
+  --fs-hero:  clamp(2.6rem, 7vw, 5rem);
+  --fs-h1:    clamp(2rem, 4.5vw, 3.2rem);
+  --fs-h2:    clamp(1.7rem, 3.5vw, 2.4rem);
+  --fs-h3:    1.3rem;
+  --fs-body:  1.05rem;
+  --fs-small: 0.9rem;
+  --fs-label: 0.78rem;
+
+  /* --- Spacing --- */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 7rem;
+
+  /* --- Layout --- */
+  --container-width: 1200px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* --- Motion --- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 0.25s var(--ease-out);
+  --transition-medium: 0.45s var(--ease-out);
+}
